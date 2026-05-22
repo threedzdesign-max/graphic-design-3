@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THREEDZ DESIGN</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0b1220;
+  color: white;
+}
+
+/* HEADER */
+header {
+  background: #0f172a;
+  padding: 20px;
+  text-align: center;
+  border-bottom: 2px solid #38bdf8;
+}
+
+header h1 {
+  margin: 0;
+  color: #38bdf8;
+  font-size: 34px;
+}
+
+header p {
+  color: #94a3b8;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.hero h2 {
+  font-size: 42px;
+}
+
+.hero span {
+  color: #38bdf8;
+}
+
+.hero button {
+  padding: 12px 25px;
+  background: #38bdf8;
+  border: none;
+  margin-top: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* SECTIONS */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+/* CARDS */
+.card {
+  background: #111827;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #1f2937;
+}
+
+.card:hover {
+  border-color: #38bdf8;
+}
+
+/* PORTFOLIO BOX */
+.box {
+  height: 160px;
+  background: #1e293b;
+  border-radius: 10px;
+}
+
+/* PRICING */
+.price {
+  background: #111827;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* CONTACT */
+input, textarea {
+  width: 80%;
+  padding: 10px;
+  margin: 8px;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #38bdf8;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0f172a;
+  color: #94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>THREEDZ DESIGN</h1>
+  <p>Creative Graphic Design Studio</p>
+</header>
+
+<div class="hero">
+  <h2>We Design Your <span>Brand Identity</span></h2>
+  <p>Social Media Posts • Logos • Photo Editing • YouTube Thumbnails • Facebook Ads</p>
+  <button onclick="window.location='#contact'">Order Now</button>
+</div>
+
+<!-- SERVICES -->
+<section>
+  <h2>Our Services</h2>
+  <div class="grid">
+    <div class="card">📱 Social Media Posts</div>
+    <div class="card">🏷️ Logo Design</div>
+    <div class="card">🎨 Photo Editing</div>
+    <div class="card">📘 Facebook Ads</div>
+    <div class="card">🎥 YouTube Thumbnails</div>
+    <div class="card">🧠 Brand Identity</div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section>
+  <h2>Our Portfolio</h2>
+  <div class="grid">
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section>
+  <h2>Pricing Plans</h2>
+  <div class="grid">
+
+    <div class="price">
+      <h3>Basic</h3>
+      <p>$5 - Simple Design</p>
+    </div>
+
+    <div class="price">
+      <h3>Standard</h3>
+      <p>$10 - Social Media Pack</p>
+    </div>
+
+    <div class="price">
+      <h3>Premium</h3>
+      <p>$25 - Full Branding Kit</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact / Order</h2>
+
+  <form onsubmit="send(event)">
+    <input id="name" placeholder="Your Name"><br>
+    <input id="service" placeholder="Service Needed"><br>
+    <textarea id="msg" placeholder="Describe your idea"></textarea><br>
+    <button type="submit">Send via WhatsApp</button>
+  </form>
+</section>
+
+<footer>
+  © 2026 THREEDZ DESIGN | All Rights Reserved
+</footer>
+
+<script>
+function send(e){
+  e.preventDefault();
+
+  let name = document.getElementById("name").value;
+  let service = document.getElementById("service").value;
+  let msg = document.getElementById("msg").value;
+
+  let text =
+  "Hello THREEDZ DESIGN 👋%0A" +
+  "Name: " + name + "%0A" +
+  "Service: " + service + "%0A" +
+  "Message: " + msg;
+
+  // Replace with your WhatsApp number
+  window.open("https://wa.me/0000000000?text=" + text);
+}
+</script>
+
+</body>
+</html>
